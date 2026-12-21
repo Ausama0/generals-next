@@ -1,0 +1,80 @@
+<p align="center"><img src="images/logo.png" width="260" alt="Generals Next logo"></p>
+
+# Generals Next
+
+A free fan-made mod for **Command & Conquer: Generals – Zero Hour**, with its own build of the game engine for **Windows and Mac**:
+new menus, a cleaner battle screen, ally pings, smooth 120 fps movement, and online matches.
+
+> **Test version.** It has been tested on one Mac. On Windows the program starts, but whole matches there, and Windows
+> against Mac, have not been tried yet. Please report what goes wrong under **Issues**.
+
+**[Download the newest version](../../releases/latest)**
+
+![Main menu](images/main-menu.jpg)
+
+## You need your own Zero Hour
+None of the original game is included. You need a copy of Zero Hour that you own (Steam, EA app or disc).
+Your original game is not copied or changed; the Mac version only adds one small file, `generalsx.big`, beside it.
+
+## Install on Windows
+Needs Windows 10 or 11, 64-bit, with Zero Hour installed.
+
+1. Download **`Generals-Next-Windows.zip`** from the [newest version](../../releases/latest).
+2. Right-click the zip and choose **Extract All**. Any folder is fine.
+3. Double-click **Play Generals Next**.
+
+It finds Zero Hour by itself. If it cannot, it asks for the folder once: the one with the file `INIZH.big` in it.
+**Play in a window** starts it in a window.
+
+Windows may warn about an unknown program, because this one is not signed. If you trust it, choose **More info**, then **Run anyway**.
+
+## Install on a Mac
+Needs a Mac with an Apple chip (M1 or newer) and macOS 27.
+
+1. Zero Hour is a Windows game, so copy its folder from a PC first. In the Steam version everything is in one folder,
+   `Command & Conquer Generals - Zero Hour`. From a disc or the EA app, also copy the folder of the first game, Generals, and put
+   both beside each other.
+2. Download **`Generals-Next-Mac.zip`** from the [newest version](../../releases/latest) and open it.
+3. Drag **Generals Next** into Applications and open it. It asks for the Zero Hour folder once.
+
+The first time, macOS blocks the app, because it is not signed. If you trust it, open **System Settings > Privacy & Security**,
+scroll down and choose **Open Anyway**.
+
+## Play online
+1. Choose **Multiplayer**, then **Play Online**. Your browser opens to sign in with Discord. The game never sees your password.
+2. Pick a player name, then open a room or join one.
+
+- Everybody needs the **same version** of Generals Next. Other mods inside the Zero Hour folder can stop players from finding each other.
+- **Play only with people you know.** Players connect directly, so others in a match can find out your internet address, and the
+  network code has not had a full security check.
+- The server is a small test server and may be switched off or emptied at any time. It keeps your player name and your
+  Discord account number, but no email address, password or chat.
+- This has nothing to do with Generals Online or GenTool. Do not use them together with it.
+
+## What is new
+| | |
+|---|---|
+| ![Ping wheel](images/ping-wheel.jpg) | **Ally pings.** Hold the key left of `1` and move the mouse: danger, attack, need help and more. |
+| ![Force start](images/countdown.jpg) | **New lobbies.** Force start with a countdown, and optional Pro Rules with weaker superweapons. |
+| ![Esc menu](images/esc-menu-logo.jpg) | **New menus** everywhere, and nothing stretched on ultrawide screens. |
+| ![Victory](images/match-victory.jpg) | **Clearer matches.** Modern messages, shortcut letters on the buttons, and an overview while you hold `Tab`. |
+
+- Units move smoothly in every picture, at up to 120 a second.
+- Better voting when a player's connection drops.
+- China's horde bonus also counts soldiers inside bunkers and transports.
+- Jarmen Kell can shoot vehicles, and the Demolition General's Kell can call a laser airstrike.
+- The bug fixes of Community Patch 2.
+
+## Remove it
+Delete the folder (Windows) or move the app to the Trash (Mac). Settings, saves and replays are shared with the original game.
+
+## Thanks and licences
+- Engine: [GeneralsX](https://github.com/fbraz3/GeneralsX), built on the work of [TheSuperHackers](https://github.com/TheSuperHackers) and the
+  source code released by Electronic Arts. GPL 3 with EA's additional terms, see [LICENSE.md](LICENSE.md). **This is a changed version, not the original.**
+- [Community Patch 2](https://github.com/TheSuperHackers/GeneralsGamePatch2) by TheSuperHackers, GPL 3. Some of its files are changed here.
+- [Control Bar Pro and Control Bar HD](https://github.com/TheSuperHackers/GeneralsControlBar) by FAS and xezon, MIT licence.
+- The licences of all other parts are in the folder `Licences` of each download.
+- **Source code:** `Generals-Next-engine-source.zip`, beside the downloads of each version, is the engine code both programs were made from.
+
+Generals Next is an unofficial fan project. It is not made, supported or approved by Electronic Arts. Command & Conquer, Generals and
+Zero Hour are trademarks of Electronic Arts Inc. The software comes without any warranty.
