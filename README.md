@@ -8,7 +8,7 @@ new menus, a cleaner battle screen, ally pings, smooth 120 fps movement, and onl
 > **Test version.** It has been tested on one Mac. On Windows the program starts, but whole matches there, and Windows
 > against Mac, have not been tried yet. Please report what goes wrong under **Issues**.
 
-**[Download the newest version](../../releases/latest)**
+**[Download the newest version](../../releases)**
 
 ![Main menu](images/main-menu.jpg)
 
@@ -19,7 +19,7 @@ Your original game is not copied or changed; the Mac version only adds one small
 ## Install on Windows
 Needs Windows 10 or 11, 64-bit, with Zero Hour installed.
 
-1. Download **`Generals-Next-Windows.zip`** from the [newest version](../../releases/latest).
+1. Download **`Generals-Next-Windows.zip`** from the [newest version](../../releases).
 2. Right-click the zip and choose **Extract All**. Any folder is fine.
 3. Double-click **Play Generals Next**.
 
@@ -34,7 +34,7 @@ Needs a Mac with an Apple chip (M1 or newer) and macOS 27.
 1. Zero Hour is a Windows game, so copy its folder from a PC first. In the Steam version everything is in one folder,
    `Command & Conquer Generals - Zero Hour`. From a disc or the EA app, also copy the folder of the first game, Generals, and put
    both beside each other.
-2. Download **`Generals-Next-Mac.zip`** from the [newest version](../../releases/latest) and open it.
+2. Download **`Generals-Next-Mac.zip`** from the [newest version](../../releases) and open it.
 3. Drag **Generals Next** into Applications and open it. It asks for the Zero Hour folder once.
 
 The first time, macOS blocks the app, because it is not signed. If you trust it, open **System Settings > Privacy & Security**,
