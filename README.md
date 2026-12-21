@@ -41,14 +41,16 @@ The first time, macOS blocks the app, because it is not signed. If you trust it,
 scroll down and choose **Open Anyway**.
 
 ## Play online
-1. Choose **Multiplayer**, then **Play Online**. Your browser opens to sign in with Discord. The game never sees your password.
-2. Pick a player name, then open a room or join one.
+1. Choose **Multiplayer**, then **Play Online**. Your browser opens to sign in with Discord or Steam. The game never sees your password.
+2. At the end the page shows a short code: type it into the game.
+3. Pick a player name, then open a room or join one. **Friends** (top right) adds friends by name, invites them and sends messages.
 
 - Everybody needs the **same version** of Generals Next. Other mods inside the Zero Hour folder can stop players from finding each other.
 - **Play only with people you know.** Players connect directly, so others in a match can find out your internet address, and the
   network code has not had a full security check.
-- The server is a small test server and may be switched off or emptied at any time. It keeps your player name and your
-  Discord account number, but no email address, password or chat.
+- The server is a small test server and may be switched off or emptied at any time. It keeps your player name, the account number
+  Discord or Steam has for you, your friends and blocks, private messages for 30 days, and reports about a player with their last lines of chat for 180 days. No email address,
+  no password. **My account** (on the Online screen) opens a page in your browser that deletes all of it at once.
 - This has nothing to do with Generals Online or GenTool. Do not use them together with it.
 
 ## What is new
