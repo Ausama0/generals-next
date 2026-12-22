@@ -5,12 +5,12 @@
 A free fan-made mod for **Command & Conquer: Generals – Zero Hour**, with its own build of the game engine for **Windows and Mac**:
 new menus, new effects, a cleaner battle screen, ally pings, smooth 120 fps movement, a harder computer player, and online matches.
 
-> **Test version (0.5).** It has only been tried on one Mac. The Windows version is made from the same code, but nobody has
-> started 0.5 on a PC yet, and a match between two real computers has not been tried either. Please report what goes wrong under **Issues**.
+> **Test version (0.5.1).** It has mostly been tried on one Mac. The Windows version is made from the same code and has been
+> tried much less, and a match between two real computers has not been tried yet. Please report what goes wrong under **Issues**.
 
 **[Download the newest version](../../releases)**
 
-**0.4 and 0.5 cannot play together.** Everybody in a match needs 0.5.
+**0.4 and 0.5 cannot play together.** Everybody in a match needs 0.5 or 0.5.1, and 0.5.1 to play online.
 
 ![Main menu](images/main-menu.jpg)
 
