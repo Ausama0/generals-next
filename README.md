@@ -3,12 +3,14 @@
 # Generals Next
 
 A free fan-made mod for **Command & Conquer: Generals – Zero Hour**, with its own build of the game engine for **Windows and Mac**:
-new menus, a cleaner battle screen, ally pings, smooth 120 fps movement, and online matches.
+new menus, new effects, a cleaner battle screen, ally pings, smooth 120 fps movement, a harder computer player, and online matches.
 
-> **Test version.** It has been tested on one Mac. On Windows the program starts, but whole matches there, and Windows
-> against Mac, have not been tried yet. Please report what goes wrong under **Issues**.
+> **Test version (0.5).** It has only been tried on one Mac. The Windows version is made from the same code, but nobody has
+> started 0.5 on a PC yet, and a match between two real computers has not been tried either. Please report what goes wrong under **Issues**.
 
 **[Download the newest version](../../releases)**
+
+**0.4 and 0.5 cannot play together.** Everybody in a match needs 0.5.
 
 ![Main menu](images/main-menu.jpg)
 
@@ -26,6 +28,8 @@ Needs Windows 10 or 11, 64-bit, with Zero Hour installed.
 It finds Zero Hour by itself. If it cannot, it asks for the folder once: the one with the file `INIZH.big` in it.
 **Play in a window** starts it in a window.
 
+To update, delete the old folder and use the new one. Your settings and saved games are kept.
+
 Windows may warn about an unknown program, because this one is not signed. If you trust it, choose **More info**, then **Run anyway**.
 
 ## Install on a Mac
@@ -36,6 +40,7 @@ Needs a Mac with an Apple chip (M1 or newer) and macOS 27.
    both beside each other.
 2. Download **`Generals-Next-Mac.zip`** from the [newest version](../../releases) and open it.
 3. Drag **Generals Next** into Applications and open it. It asks for the Zero Hour folder once.
+   To update, let it replace the old one. Your settings and saved games are kept.
 
 The first time, macOS blocks the app, because it is not signed. If you trust it, open **System Settings > Privacy & Security**,
 scroll down and choose **Open Anyway**.
@@ -43,28 +48,45 @@ scroll down and choose **Open Anyway**.
 ## Play online
 1. Choose **Multiplayer**, then **Play Online**. Your browser opens to sign in with Discord or Steam. The game never sees your password.
 2. At the end the page shows a short code: type it into the game.
-3. Pick a player name, then open a room or join one. **Friends** (top right) adds friends by name, invites them and sends messages.
+3. Pick a player name, then open a room or join one. **Friends** (top right, or `F2`) adds friends by name, invites them and sends messages.
+4. If your connection drops during a match, you have three minutes to come back. Others can watch a running match, one minute behind; the host can switch that off.
 
 - Everybody needs the **same version** of Generals Next. Other mods inside the Zero Hour folder can stop players from finding each other.
 - **Play only with people you know.** Players connect directly, so others in a match can find out your internet address, and the
-  network code has not had a full security check.
+  network code has not had a full security check. **Quick match** brings you together with a player you do not know, so this goes for it too.
 - The server is a small test server and may be switched off or emptied at any time. It keeps your player name, the account number
-  Discord or Steam has for you, your friends and blocks, private messages for 30 days, and reports about a player with their last lines of chat for 180 days. No email address,
+  Discord or Steam has for you, your rank, your friends and blocks, private messages for 30 days, replays you share with a code for 30 days, and reports about a player with their last lines of chat for 180 days. No email address,
   no password. **My account** (on the Online screen) opens a page in your browser that deletes all of it at once.
 - This has nothing to do with Generals Online or GenTool. Do not use them together with it.
 
-## What is new
+## What it adds
+The pictures are from an earlier version; the menus look different in 0.5.
+
 | | |
 |---|---|
 | ![Ping wheel](images/ping-wheel.jpg) | **Ally pings.** Hold the key left of `1` and move the mouse: danger, attack, need help and more. |
 | ![Force start](images/countdown.jpg) | **New lobbies.** Force start with a countdown, and optional Pro Rules with weaker superweapons. |
 | ![Esc menu](images/esc-menu-logo.jpg) | **New menus** everywhere, and nothing stretched on ultrawide screens. |
-| ![Victory](images/match-victory.jpg) | **Clearer matches.** Modern messages, shortcut letters on the buttons, and an overview while you hold `Tab`. |
+| ![Victory](images/match-victory.jpg) | **Clearer matches.** Shortcut letters on the buttons, an overview while you hold `Tab`, and a full table with chat after the match. |
 
 - Units move smoothly in every picture, at up to 120 a second.
+
+**New in 0.5**
+- New explosions, smoke, fire and shots, and an air-raid siren for the nuclear missile. The original effects are still there: choose Classic in Options.
+- Menus in navy, midnight or grey, and options sorted into pages with three presets.
+- No more pauses in large matches, and build buttons that react at once.
+- Control groups, idle builders and idle factories on the screen. Hold `Shift` to see where units go.
+- Doom enemy, a computer player above Hard.
+- Come back into an online match, watch a running one, and share replays with a code.
+- Replays can be paused, sped up and moved to any time.
+- The Demolition General's Jarmen Kell is the original one again.
+
+The full list is with the [newest version](../../releases).
+
+**Also in it**
 - Better voting when a player's connection drops.
 - China's horde bonus also counts soldiers inside bunkers and transports.
-- Jarmen Kell can shoot vehicles, and the Demolition General's Kell can call a laser airstrike.
+- The normal GLA's Jarmen Kell can shoot vehicles.
 - The bug fixes of Community Patch 2.
 
 ## Remove it
