@@ -3,14 +3,14 @@
 # Generals Next
 
 A free fan-made mod for **Command & Conquer: Generals – Zero Hour**, with its own build of the game engine for **Windows and Mac**:
-new menus, new effects, a cleaner battle screen, ally pings, smooth 120 fps movement, a harder computer player, and online matches.
+five game modes, matches for up to 16 players, new menus and effects, ally pings, smooth 120 fps movement, a harder computer player, and online matches.
 
-> **Test version (0.5.1).** It has mostly been tried on one Mac. The Windows version is made from the same code and has been
-> tried much less, and a match between two real computers has not been tried yet. Please report what goes wrong under **Issues**.
+> **Test version (0.6).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
+> started 0.6 on a PC yet, and a match between two homes has not been tried either. Please report what goes wrong under **Issues**.
 
 **[Download the newest version](../../releases)**
 
-**0.4 and 0.5 cannot play together.** Everybody in a match needs 0.5 or 0.5.1, and 0.5.1 to play online.
+**Everybody in a match needs 0.6.** It cannot play together with older versions.
 
 ![Main menu](images/main-menu.jpg)
 
@@ -46,44 +46,59 @@ The first time, macOS blocks the app, because it is not signed. If you trust it,
 scroll down and choose **Open Anyway**.
 
 ## Play online
-1. Choose **Multiplayer**, then **Play Online**. Your browser opens to sign in with Discord or Steam. The game never sees your password.
+1. Choose **Online** in the main menu, then **Sign in**. Your browser opens to sign in with Discord or Steam. The game never sees your password.
 2. At the end the page shows a short code: type it into the game.
-3. Pick a player name, then open a room or join one. **Friends** (top right, or `F2`) adds friends by name, invites them and sends messages.
-4. If your connection drops during a match, you have three minutes to come back. Others can watch a running match, one minute behind; the host can switch that off.
+3. Pick a player name. Then choose **Custom game** to open a room or join one, or **Quick game** (Classic or Chaos) to be matched with somebody. **Friends** (or `F2`) adds friends by name, invites them and sends messages.
+4. If a direct connection does not work, the host can set **Connection** to **Server** in the room. Orders then arrive a little later.
+5. If your connection drops during a match, you have three minutes to come back. Others can watch a running match, one minute behind; the host can switch that off.
 
 - Everybody needs the **same version** of Generals Next. Other mods inside the Zero Hour folder can stop players from finding each other.
-- **Play only with people you know.** Players connect directly, so others in a match can find out your internet address, and the
-  network code has not had a full security check. **Quick match** brings you together with a player you do not know, so this goes for it too.
+- **Play only with people you know.** Players connect directly unless the host has chosen Server, so others can find out your internet address, and the
+  network code has not had a full security check. **Quick game** and **Ranked** bring you together with a player you do not know, so this goes for them too.
 - The server is a small test server and may be switched off or emptied at any time. It keeps your player name, the account number
   Discord or Steam has for you, your rank, your friends and blocks, private messages for 30 days, replays you share with a code for 30 days, and reports about a player with their last lines of chat for 180 days. No email address,
-  no password. **My account** (on the Online screen) opens a page in your browser that deletes all of it at once.
+  no password. **My account** (under **Online**) opens a page in your browser that deletes all of it at once.
 - This has nothing to do with Generals Online or GenTool. Do not use them together with it.
 
 ## What it adds
-The pictures are from an earlier version; the menus look different in 0.5.
+**Five modes**, for skirmish, local network and online rooms:
+
+| Mode | Players | What it is about |
+|---|---|---|
+| **Classic** | 2 to 16 | Zero Hour as you know it: destroy every enemy. |
+| **Chaos** | 2 to 10 | No general's powers. Pick one of three augments at the start and with every level, up to seven. There are 90. |
+| **Capture the Flag** | 2 to 6 | Two teams, five flags. Hold three of them for three minutes. |
+| **Mid King** | 2 to 5 | Everyone alone. Break the defences of the castle in the middle, take it and hold it for 30 seconds. |
+| **Horde Survival** | 1 to 4 | Together against 20 waves, on three difficulty levels, and on without end if you like. |
+
+**Up to 16 players** in one match, and 12 new maps of our own.
+
+The pictures are from an earlier version; the menus look different in 0.6.
 
 | | |
 |---|---|
 | ![Ping wheel](images/ping-wheel.jpg) | **Ally pings.** Hold the key left of `1` and move the mouse: danger, attack, need help and more. |
-| ![Force start](images/countdown.jpg) | **New lobbies.** Force start with a countdown, and optional Pro Rules with weaker superweapons. |
+| ![Force start](images/countdown.jpg) | **New rooms.** Force start with a countdown, and optional Pro Rules with weaker superweapons. |
 | ![Esc menu](images/esc-menu-logo.jpg) | **New menus** everywhere, and nothing stretched on ultrawide screens. |
 | ![Victory](images/match-victory.jpg) | **Clearer matches.** Shortcut letters on the buttons, an overview while you hold `Tab`, and a full table with chat after the match. |
 
 - Units move smoothly in every picture, at up to 120 a second.
 
-**New in 0.5**
-- New explosions, smoke, fire and shots, and an air-raid siren for the nuclear missile. The original effects are still there: choose Classic in Options.
-- Menus in navy, midnight or grey, and options sorted into pages with three presets.
-- No more pauses in large matches, and build buttons that react at once.
-- Control groups, idle builders and idle factories on the screen. Hold `Shift` to see where units go.
-- Doom enemy, a computer player above Hard.
-- Come back into an online match, watch a running one, and share replays with a code.
-- Replays can be paused, sped up and moved to any time.
-- The Demolition General's Jarmen Kell is the original one again.
+**New in 0.6**
+- The four new modes, each with a short guide at the start of the match.
+- Matches for up to 16 players, with Defcon 10, 12 and 16 among the new maps.
+- New menus with two ways in, Online and Local.
+- A room can connect over our server when a direct connection fails.
+- Less smoke on a target under fire, and a lower nuclear mushroom that fades sooner.
 
 The full list is with the [newest version](../../releases).
 
 **Also in it**
+- New explosions, smoke, fire and shots. The original effects are still there: choose Classic in Options.
+- Options sorted into pages, with three presets.
+- Control groups, idle builders and idle factories on the screen. Hold `Shift` to see where units go.
+- Doom enemy, a computer player above Hard.
+- Come back into an online match, watch a running one, and share replays with a code. Replays can be paused, sped up and moved to any time.
 - Better voting when a player's connection drops.
 - China's horde bonus also counts soldiers inside bunkers and transports.
 - The normal GLA's Jarmen Kell can shoot vehicles.
