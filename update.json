@@ -1,19 +1,19 @@
 {
- "version": "0.7",
+ "version": "0.7.1",
  "rules": 7,
- "minimum": "0.7",
+ "minimum": "0.7.1",
  "tag": "v0.7-test",
- "news": "group\tNEXT mode\tنمط NEXT\nmatch\tA sixth mode, NEXT, for new units and maps. It plays on every Classic map and on its own.\tنمط سادس، NEXT، للوحدات والخرائط الجديدة. يُلعب على كل خرائط الكلاسيكي وعلى خرائطه الخاصة.\nmatch\tNaval Forces, a switch beside Pro Rules: on brings shipyards, ships and sea maps; off leaves them out.\tالقوات البحرية، مفتاح بجانب قواعد المحترفين: تشغيله يجلب أحواض السفن والسفن وخرائط البحر، وإيقافه يستبعدها.\nmatch\t19 ships: seven for the USA, six for China, six for the GLA, each side with its own shipyard.\t19 سفينة: سبع للولايات المتحدة وست للصين وست لجيش التحرير، ولكل جيش حوض سفنه.\nmatch\tAircraft carrier, submarines, hovercraft that land tanks on a beach, a raft that launches drones, ships disguised as fishing boats.\tحاملة طائرات وغواصات وحوّامات تنزل الدبابات على الشاطئ وطوف يطلق مسيّرات وسفن متنكرة بهيئة قوارب صيد.\nmatch\tSea oil rigs: capture one from a boat and it pays like an oil derrick.\tمنصات نفط بحرية: استولِ على واحدة من قارب فتدرّ المال مثل بئر النفط.\nitem\t23 new maps for 2 to 16 players: eleven sea maps and twelve with land and water.\t23 خريطة جديدة من لاعبين إلى 16 لاعبًا: إحدى عشرة خريطة بحرية واثنتا عشرة تجمع اليابسة والماء.\ngroup\tLook\tالشكل\nitem\tNew water for lakes and seas: no visible pattern, lighter at the shore, darker where it is deep, with foam.\tمياه جديدة للبحيرات والبحار: دون نمط متكرر ظاهر، أفتح عند الشاطئ وأغمق في العمق، مع رغوة.\nitem\tClassic water stays available: Options, Picture, \"Water: New / Classic\".\tالمياه الكلاسيكية باقية: الإعدادات، الصورة، «المياه: جديدة / كلاسيكية».\nitem\tMoving ships leave a wake on the water. Ships you cannot see leave none.\tتترك السفن المتحركة أثرًا على الماء. السفن التي لا تراها لا تترك أثرًا.\ngroup\tUpdates\tالتحديثات\nitem\tThe game updates itself: it tells you about a new version, downloads it when you say so, and restarts.\tتحدّث اللعبة نفسها: تخبرك بالإصدار الجديد، وتنزّله عندما توافق، ثم تعمل من جديد.\nitem\tPlaying online needs the newest version; campaign, skirmish and local network always work.\tاللعب عبر الإنترنت يحتاج إلى أحدث إصدار، أما الحملة والمناوشات والشبكة المحلية فتعمل دائمًا.\n",
+ "news": "group\tShips\tالسفن\nmatch\tA ship pushes an enemy ship that is not heavier out of a narrow passage. A heavier one still blocks the way.\tتدفع السفينة سفينة معادية ليست أثقل منها خارج الممر الضيق. أما الأثقل فتبقى تسد الطريق.\nmatch\tBoofang Flamer: the Fire Wall button lays a line of fire on water or shore for a few seconds.\tسفينة Boofang Flamer: زر جدار النار يمد خطًا من النار على الماء أو الشاطئ لبضع ثوان.\nmatch\tTechnical Boat: enemy ships sunk by the GLA leave a crate. The first brings a stronger gun, the second a rocket launcher.\tقارب Technical Boat: السفن المعادية التي يغرقها جيش التحرير تترك صندوقًا. الأول يمنح مدفعًا أقوى، والثاني قاذفة صواريخ.\nmatch\tSea Crawler sees submarines and other hidden units near it.\tترى Sea Crawler الغواصات والوحدات المخفية الأخرى القريبة منها.\ngroup\tUpdates\tالتحديثات\nitem\t0.7 was put up twice on its first day, and the two could not play together. With 0.7.1 everybody has the same version.\tنُشر الإصدار 0.7 مرتين في يومه الأول، ولم تكن النسختان تلعبان معًا. مع 0.7.1 يصبح لدى الجميع الإصدار نفسه.\n",
  "files": {
   "mac": {
    "name": "Generals-Next-Mac.zip",
-   "size": 111338146,
-   "sha256": "e4dcf5e1aa4964327c9ff3ad7d613436e770102abc1dff2484c45a39024c443f"
+   "size": 111337685,
+   "sha256": "6689b03b5892bdee06d4bd7d53e9554a1d69a75d0894f630667631b9cdee4be7"
   },
   "windows": {
    "name": "Generals-Next-Windows.zip",
-   "size": 97228292,
-   "sha256": "00eba0b3cc8a200a419381af83a7b2d13140ffd8fd8c637966434c7e08289a0d"
+   "size": 97227838,
+   "sha256": "9657edc899b60266f381175cd2b11e0d4f1ba97a53e69eb69947bfb700fbea41"
   }
  }
 }
