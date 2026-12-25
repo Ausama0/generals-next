@@ -1,0 +1,19 @@
+{
+ "version": "0.7",
+ "rules": 6,
+ "minimum": "0.7",
+ "tag": "v0.7-test",
+ "news": "group\tNEXT mode\tنمط NEXT\nmatch\tA sixth mode, NEXT, for new units and maps. It plays on every Classic map and on its own.\tنمط سادس، NEXT، للوحدات والخرائط الجديدة. يُلعب على كل خرائط الكلاسيكي وعلى خرائطه الخاصة.\nmatch\tNaval Forces, a switch beside Pro Rules: on brings shipyards, ships and sea maps; off leaves them out.\tالقوات البحرية، مفتاح بجانب قواعد المحترفين: تشغيله يجلب أحواض السفن والسفن وخرائط البحر، وإيقافه يستبعدها.\nmatch\t19 ships: seven for the USA, six for China, six for the GLA, each side with its own shipyard.\t19 سفينة: سبع للولايات المتحدة وست للصين وست لجيش التحرير، ولكل جيش حوض سفنه.\nmatch\tAircraft carrier, submarines, hovercraft that land tanks on a beach, a raft that launches drones, ships disguised as fishing boats.\tحاملة طائرات وغواصات وحوّامات تنزل الدبابات على الشاطئ وطوف يطلق مسيّرات وسفن متنكرة بهيئة قوارب صيد.\nmatch\tSea oil rigs: capture one from a boat and it pays like an oil derrick.\tمنصات نفط بحرية: استولِ على واحدة من قارب فتدرّ المال مثل بئر النفط.\nitem\t23 new maps for 2 to 16 players: eleven sea maps and twelve with land and water.\t23 خريطة جديدة من لاعبين إلى 16 لاعبًا: إحدى عشرة خريطة بحرية واثنتا عشرة تجمع اليابسة والماء.\ngroup\tLook\tالشكل\nitem\tNew water for lakes and seas: no visible pattern, lighter at the shore, darker where it is deep, with foam.\tمياه جديدة للبحيرات والبحار: دون نمط متكرر ظاهر، أفتح عند الشاطئ وأغمق في العمق، مع رغوة.\nitem\tClassic water stays available: Options, Picture, \"Water: New / Classic\".\tالمياه الكلاسيكية باقية: الإعدادات، الصورة، «المياه: جديدة / كلاسيكية».\nitem\tMoving ships leave a wake on the water. Ships you cannot see leave none.\tتترك السفن المتحركة أثرًا على الماء. السفن التي لا تراها لا تترك أثرًا.\ngroup\tUpdates\tالتحديثات\nitem\tThe game updates itself: it tells you about a new version, downloads it when you say so, and restarts.\tتحدّث اللعبة نفسها: تخبرك بالإصدار الجديد، وتنزّله عندما توافق، ثم تعمل من جديد.\nitem\tPlaying online needs the newest version; campaign, skirmish and local network always work.\tاللعب عبر الإنترنت يحتاج إلى أحدث إصدار، أما الحملة والمناوشات والشبكة المحلية فتعمل دائمًا.\n",
+ "files": {
+  "mac": {
+   "name": "Generals-Next-Mac.zip",
+   "size": 111336035,
+   "sha256": "76a47aa0614d0a555d8564225942f00c19f2769be246f224e850eb3ad5f0ba57"
+  },
+  "windows": {
+   "name": "Generals-Next-Windows.zip",
+   "size": 97220284,
+   "sha256": "09d0e0b64aa668a39fe5f810816221c32d566e74c4671b6e276af2f7194197c0"
+  }
+ }
+}
