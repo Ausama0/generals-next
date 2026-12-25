@@ -5,14 +5,14 @@
 A free fan-made mod for **Command & Conquer: Generals – Zero Hour**, with its own build of the game engine for **Windows and Mac**:
 six game modes, ships and sea maps, matches for up to 16 players, new menus and effects, ally pings, smooth 120 fps movement, a harder computer player, and online matches.
 
-> **Test version (0.7).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
-> started 0.7 on a PC yet, and a match between two homes has not been tried either. Please report what goes wrong under **Issues**.
+> **Test version (0.7.1).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
+> started 0.7.1 on a PC yet, and a match between two homes has not been tried either. Please report what goes wrong under **Issues**.
 
 **[Download the newest version](../../releases)**
 
-**Everybody in a match needs 0.7.** It cannot play together with older versions.
-**Downloaded 0.7 in its first hours on 25 December?** Please download it once more: it was put up again, the first copy cannot play with this one and does not find it by itself. A game room shows which one you have: **Rules number 7** is this one, 6 the first.
-From 0.7 on the game finds new versions by itself and gets them when you say so. If you have 0.6 or older, download 0.7 by hand one more time.
+**Everybody in a match needs 0.7.1.** It cannot play together with older versions.
+**You have 0.7?** The game offers 0.7.1 by itself: choose **Update now** in the main menu.
+From 0.7 on the game finds new versions by itself and gets them when you say so. If you have 0.6 or older, download this version by hand one more time.
 
 ![Main menu](images/main-menu.jpg)
 
@@ -87,6 +87,10 @@ The pictures are from an earlier version; the menus look different now.
 | ![Victory](images/match-victory.jpg) | **Clearer matches.** Shortcut letters on the buttons, an overview while you hold `Tab`, and a full table with chat after the match. |
 
 - Units move smoothly in every picture, at up to 120 a second.
+
+**New in 0.7.1**
+- Ships push enemy ships that are not heavier out of narrow passages, and three ships have a new ability: a wall of fire, crates from sunken ships, and seeing submarines.
+- Everybody has the same version again: 0.7 was put up twice, and the two could not play together.
 
 **New in 0.7**
 - NEXT, a sixth mode, with ships for all three sides: an aircraft carrier, submarines, hovercraft that land tanks, ships in disguise.
