@@ -3,14 +3,15 @@
 # Generals Next
 
 A free fan-made mod for **Command & Conquer: Generals – Zero Hour**, with its own build of the game engine for **Windows and Mac**:
-five game modes, matches for up to 16 players, new menus and effects, ally pings, smooth 120 fps movement, a harder computer player, and online matches.
+six game modes, ships and sea maps, matches for up to 16 players, new menus and effects, ally pings, smooth 120 fps movement, a harder computer player, and online matches.
 
-> **Test version (0.6).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
-> started 0.6 on a PC yet, and a match between two homes has not been tried either. Please report what goes wrong under **Issues**.
+> **Test version (0.7).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
+> started 0.7 on a PC yet, and a match between two homes has not been tried either. Please report what goes wrong under **Issues**.
 
 **[Download the newest version](../../releases)**
 
-**Everybody in a match needs 0.6.** It cannot play together with older versions.
+**Everybody in a match needs 0.7.** It cannot play together with older versions.
+From 0.7 on the game finds new versions by itself and gets them when you say so. If you have 0.6 or older, download 0.7 by hand one more time.
 
 ![Main menu](images/main-menu.jpg)
 
@@ -28,9 +29,10 @@ Needs Windows 10 or 11, 64-bit, with Zero Hour installed.
 It finds Zero Hour by itself. If it cannot, it asks for the folder once: the one with the file `INIZH.big` in it.
 **Play in a window** starts it in a window.
 
-To update, delete the old folder and use the new one. Your settings and saved games are kept.
+**To update:** the game shows a new version in the main menu; choose **Update now**, then **Restart to finish**. Nothing is downloaded before you say so, and if a new version
+does not start, the old one comes back. From 0.6 or older, delete the old folder and use the new one. Your settings and saved games are kept.
 
-Windows may warn about an unknown program, because this one is not signed. If you trust it, choose **More info**, then **Run anyway**.
+Windows may warn about an unknown program, because this one is not signed, and again after an update. If you trust it, choose **More info**, then **Run anyway**.
 
 ## Install on a Mac
 Needs a Mac with an Apple chip (M1 or newer) and macOS 27.
@@ -40,7 +42,7 @@ Needs a Mac with an Apple chip (M1 or newer) and macOS 27.
    both beside each other.
 2. Download **`Generals-Next-Mac.zip`** from the [newest version](../../releases) and open it.
 3. Drag **Generals Next** into Applications and open it. It asks for the Zero Hour folder once.
-   To update, let it replace the old one. Your settings and saved games are kept.
+   It updates itself in the same way as on Windows, see above. From 0.6 or older, let the new one replace the old one.
 
 The first time, macOS blocks the app, because it is not signed. If you trust it, open **System Settings > Privacy & Security**,
 scroll down and choose **Open Anyway**.
@@ -61,7 +63,7 @@ scroll down and choose **Open Anyway**.
 - This has nothing to do with Generals Online or GenTool. Do not use them together with it.
 
 ## What it adds
-**Five modes**, for skirmish, local network and online rooms:
+**Six modes**, for skirmish, local network and online rooms:
 
 | Mode | Players | What it is about |
 |---|---|---|
@@ -70,10 +72,11 @@ scroll down and choose **Open Anyway**.
 | **Capture the Flag** | 2 to 6 | Two teams, five flags. Hold three of them for three minutes. |
 | **Mid King** | 2 to 5 | Everyone alone. Break the defences of the castle in the middle, take it and hold it for 30 seconds. |
 | **Horde Survival** | 1 to 4 | Together against 20 waves, on three difficulty levels, and on without end if you like. |
+| **NEXT** | 2 to 16 | New units and maps on top of Classic. With **Naval Forces** on: shipyards, 19 ships, sea oil rigs and sea maps. |
 
-**Up to 16 players** in one match, and 12 new maps of our own.
+**Up to 16 players** in one match, and 35 maps of our own.
 
-The pictures are from an earlier version; the menus look different in 0.6.
+The pictures are from an earlier version; the menus look different now.
 
 | | |
 |---|---|
@@ -84,12 +87,11 @@ The pictures are from an earlier version; the menus look different in 0.6.
 
 - Units move smoothly in every picture, at up to 120 a second.
 
-**New in 0.6**
-- The four new modes, each with a short guide at the start of the match.
-- Matches for up to 16 players, with Defcon 10, 12 and 16 among the new maps.
-- New menus with two ways in, Online and Local.
-- A room can connect over our server when a direct connection fails.
-- Less smoke on a target under fire, and a lower nuclear mushroom that fades sooner.
+**New in 0.7**
+- NEXT, a sixth mode, with ships for all three sides: an aircraft carrier, submarines, hovercraft that land tanks, ships in disguise.
+- 23 maps for it, for 2 to 16 players.
+- New water, with foam at the shore and wakes behind the ships. The classic water is still there, in Options.
+- The game updates itself.
 
 The full list is with the [newest version](../../releases).
 
