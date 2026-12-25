@@ -11,6 +11,7 @@ six game modes, ships and sea maps, matches for up to 16 players, new menus and 
 **[Download the newest version](../../releases)**
 
 **Everybody in a match needs 0.7.** It cannot play together with older versions.
+**Downloaded 0.7 in its first hours on 25 December?** Please download it once more: it was put up again, the first copy cannot play with this one and does not find it by itself. A game room shows which one you have: **Rules number 7** is this one, 6 the first.
 From 0.7 on the game finds new versions by itself and gets them when you say so. If you have 0.6 or older, download 0.7 by hand one more time.
 
 ![Main menu](images/main-menu.jpg)
