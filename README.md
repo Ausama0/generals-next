@@ -3,15 +3,15 @@
 # Generals Next
 
 A free fan-made mod for **Command & Conquer: Generals – Zero Hour**, with its own build of the game engine for **Windows and Mac**:
-six game modes, ships and sea maps, matches for up to 16 players, new menus and effects, ally pings, smooth 120 fps movement, a harder computer player, and online matches.
+six game modes, ships and sea maps, matches for up to 16 players, new menus and effects, ally pings, smooth 120 fps movement, a harder computer player, and online matches with a ranking.
 
-> **Test version (0.7.1).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
-> started 0.7.1 on a PC yet, and a match between two homes has not been tried either. Please report what goes wrong under **Issues**.
+> **Test version (0.8).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
+> started 0.8 on a PC yet, and a match between two homes has not been tried either. Please report what goes wrong under **Issues**.
 
 **[Download the newest version](../../releases)**
 
-**Everybody in a match needs 0.7.1.** It cannot play together with older versions.
-**You have 0.7?** The game offers 0.7.1 by itself: choose **Update now** in the main menu.
+**Everybody in a match needs 0.8.** It cannot play together with older versions.
+**You have 0.7 or 0.7.1?** The game offers 0.8 by itself: choose **Update now** in the main menu.
 From 0.7 on the game finds new versions by itself and gets them when you say so. If you have 0.6 or older, download this version by hand one more time.
 
 ![Main menu](images/main-menu.jpg)
@@ -33,6 +33,8 @@ It finds Zero Hour by itself. If it cannot, it asks for the folder once: the one
 **To update:** the game shows a new version in the main menu; choose **Update now**, then **Restart to finish**. Nothing is downloaded before you say so, and if a new version
 does not start, the old one comes back. From 0.6 or older, delete the old folder and use the new one. Your settings and saved games are kept.
 
+<img src="images/update-panel.png" width="480" alt="The update panel">
+
 Windows may warn about an unknown program, because this one is not signed, and again after an update. If you trust it, choose **More info**, then **Run anyway**.
 
 ## Install on a Mac
@@ -51,7 +53,7 @@ scroll down and choose **Open Anyway**.
 ## Play online
 1. Choose **Online** in the main menu, then **Sign in**. Your browser opens to sign in with Discord or Steam. The game never sees your password.
 2. At the end the page shows a short code: type it into the game.
-3. Pick a player name. Then choose **Custom game** to open a room or join one, or **Quick game** (Classic or Chaos) to be matched with somebody. **Friends** (or `F2`) adds friends by name, invites them and sends messages.
+3. Pick a player name. Then choose **Custom game** to open a room or join one, or **Quick game** (Classic or Chaos) to be matched with somebody, or **Ranked** to play for points, 1 against 1 or 2 against 2. **Friends** (or `F2`) adds friends by name, invites them and sends messages.
 4. If a direct connection does not work, the host can set **Connection** to **Server** in the room. Orders then arrive a little later.
 5. If your connection drops during a match, you have three minutes to come back. Others can watch a running match, one minute behind; the host can switch that off.
 
@@ -61,6 +63,8 @@ scroll down and choose **Open Anyway**.
 - The server is a small test server and may be switched off or emptied at any time. It keeps your player name, the account number
   Discord or Steam has for you, your rank, your friends and blocks, private messages for 30 days, replays you share with a code for 30 days, and reports about a player with their last lines of chat for 180 days. No email address,
   no password. **My account** (under **Online**) opens a page in your browser that deletes all of it at once.
+- **Ranked is public:** a web page that everybody can open shows the names and tiers of the best 100 players of each ladder. Inside the game, other players also see your wins and losses. The server keeps ranked results
+  for a year and the recording of each ranked match for 30 days. Deleting your account takes you off the list.
 - This has nothing to do with Generals Online or GenTool. Do not use them together with it.
 
 ## What it adds
@@ -69,15 +73,29 @@ scroll down and choose **Open Anyway**.
 | Mode | Players | What it is about |
 |---|---|---|
 | **Classic** | 2 to 16 | Zero Hour as you know it: destroy every enemy. |
-| **Chaos** | 2 to 10 | No general's powers. Pick one of three augments at the start and with every level, up to seven. There are 90. |
+| **Chaos** | 2 to 10 | No general's powers. Pick one of three augments at the start and with every level, up to seven. There are more than 90. |
 | **Capture the Flag** | 2 to 6 | Two teams, five flags. Hold three of them for three minutes. |
 | **Mid King** | 2 to 5 | Everyone alone. Break the defences of the castle in the middle, take it and hold it for 30 seconds. |
 | **Horde Survival** | 1 to 4 | Together against 20 waves, on three difficulty levels, and on without end if you like. |
 | **NEXT** | 2 to 16 | New units and maps on top of Classic. With **Naval Forces** on: shipyards, 19 ships, sea oil rigs and sea maps. |
 
+![Mode cards](images/modes.jpg)
+
+### Naval Forces
+![A fleet at sea](images/sea-fleet.jpg)
+
+| | |
+|---|---|
+| ![A carrier launching aircraft](images/sea-carrier.jpg) | **Aircraft carrier.** It builds jets, starts them from its deck and takes them back. |
+| ![A submarine](images/sea-submarine.jpg) | **Submarines and disguises.** A Chinese submarine torpedoes a freighter, which is a GLA missile ship in disguise. |
+| ![A landing on a beach](images/sea-landing.jpg) | **Landings.** Hovercraft carry tanks and soldiers to a beach. |
+| ![A shipyard](images/sea-shipyard.jpg) | **Shipyards.** Each side has its own. China’s has just finished a corvette. |
+| ![An oil rig](images/sea-oil-rig.jpg) | **Sea oil rigs.** Capture one from a boat and it pays like an oil derrick. |
+
 **Up to 16 players** in one match, and 35 maps of our own.
 
-The pictures are from an earlier version; the menus look different now.
+### Everywhere
+These four pictures are from an earlier version; the menus look different now.
 
 | | |
 |---|---|
@@ -88,9 +106,12 @@ The pictures are from an earlier version; the menus look different now.
 
 - Units move smoothly in every picture, at up to 120 a second.
 
-**New in 0.7.1**
-- Ships push enemy ships that are not heavier out of narrow passages, and three ships have a new ability: a wall of fire, crates from sunken ships, and seeing submarines.
-- Everybody has the same version again: 0.7 was put up twice, and the two could not play together.
+**New in 0.8**
+- Ranked matches, 1 against 1 and 2 against 2, with points, ten tiers and seasons of three months.
+- Damaged ships are repaired at a shipyard, and the prices and strength of all ships were settled.
+- Computer players build fleets and fight at sea, differently on every level.
+- Chaos: one tier for all players in every round, and no card is offered twice.
+- New pictures in the menus.
 
 **New in 0.7**
 - NEXT, a sixth mode, with ships for all three sides: an aircraft carrier, submarines, hovercraft that land tanks, ships in disguise.
@@ -108,7 +129,6 @@ The full list is with the [newest version](../../releases).
 - Come back into an online match, watch a running one, and share replays with a code. Replays can be paused, sped up and moved to any time.
 - Better voting when a player's connection drops.
 - China's horde bonus also counts soldiers inside bunkers and transports.
-- The normal GLA's Jarmen Kell can shoot vehicles.
 - The bug fixes of Community Patch 2.
 
 ## Remove it
