@@ -1,19 +1,19 @@
 {
- "version": "0.7.1",
- "rules": 7,
- "minimum": "0.7.1",
- "tag": "v0.7-test",
- "news": "group\tShips\tالسفن\nmatch\tA ship pushes an enemy ship that is not heavier out of a narrow passage. A heavier one still blocks the way.\tتدفع السفينة سفينة معادية ليست أثقل منها خارج الممر الضيق. أما الأثقل فتبقى تسد الطريق.\nmatch\tBoofang Flamer: the Fire Wall button lays a line of fire on water or shore for a few seconds.\tسفينة Boofang Flamer: زر جدار النار يمد خطًا من النار على الماء أو الشاطئ لبضع ثوان.\nmatch\tTechnical Boat: enemy ships sunk by the GLA leave a crate. The first brings a stronger gun, the second a rocket launcher.\tقارب Technical Boat: السفن المعادية التي يغرقها جيش التحرير تترك صندوقًا. الأول يمنح مدفعًا أقوى، والثاني قاذفة صواريخ.\nmatch\tSea Crawler sees submarines and other hidden units near it.\tترى Sea Crawler الغواصات والوحدات المخفية الأخرى القريبة منها.\ngroup\tUpdates\tالتحديثات\nitem\t0.7 was put up twice on its first day, and the two could not play together. With 0.7.1 everybody has the same version.\tنُشر الإصدار 0.7 مرتين في يومه الأول، ولم تكن النسختان تلعبان معًا. مع 0.7.1 يصبح لدى الجميع الإصدار نفسه.\n",
+ "version": "0.8",
+ "rules": 8,
+ "minimum": "0.8",
+ "tag": "v0.8-test",
+ "news": "group\tRanked\tالمصنّف\nitem\tNew: Ranked matches 1 against 1 and 2 against 2, with points, ten tiers and seasons of three months.\tجديد: مباريات مصنّفة 1 ضد 1 و2 ضد 2، بنقاط وعشر درجات ومواسم مدتها ثلاثة أشهر.\nitem\tNew: a ranking list with your own place and a \"friends only\" filter.\tجديد: قائمة ترتيب تُظهر مكانك، مع خيار «الأصدقاء فقط».\nitem\tAfter a ranked match you see the points won or lost and any promotion.\tبعد المباراة المصنّفة ترى النقاط التي ربحتها أو خسرتها وأي ترقية.\nitem\tThe rank you earn from experience is now called Level.\tالرتبة التي تكسبها بالخبرة صار اسمها «المستوى».\ngroup\tShips\tالسفن\nmatch\tFixed: depth charges and torpedoes could put players on different systems out of step in a naval match.\tإصلاح: قذائف الأعماق والطوربيدات كانت قد تُفقد التزامن بين لاعبين على أنظمة مختلفة في مباراة بحرية.\nmatch\tA shipyard's rally point can be set on the water, and new ships sail to it. The carrier's rally point works too.\tيمكن الآن وضع نقطة تجمع حوض السفن على الماء، وتبحر السفن الجديدة إليها. وتعمل أيضًا نقطة تجمع حاملة الطائرات.\nitem\tFixed: a shipyard can be clicked from the moment it is placed, so you can cancel it or send another builder to finish it.\tإصلاح: يمكن النقر على حوض السفن منذ لحظة وضعه، فتستطيع إلغاءه أو إرسال عامل بناء آخر لإكماله.\nmatch\tNew: send a damaged ship to your own or an ally's shipyard and it is repaired there, free, like a tank at the War Factory.\tجديد: أرسل السفينة المتضررة إلى حوض سفنك أو حوض حليفك لتُصلَح هناك مجانًا، مثل الدبابة عند مصنع الحرب.\nmatch\tShip prices and strength were settled so that no ship is the clear best buy. The King of the Ocean is weaker.\tضُبطت أسعار السفن وقوتها حتى لا تكون سفينة واحدة أفضل صفقة بوضوح. صارت King of the Ocean أضعف.\nmatch\tComputer players build more warships with Naval Forces on, and Easy, Medium and Hard differ at sea.\tلاعبو الكمبيوتر يبنون سفنًا حربية أكثر مع تفعيل القوات البحرية، وتختلف المستويات السهل والمتوسط والصعب في البحر.\nitem\tSharp pictures for all ships, yards, the drone and the oil rig in the control bar.\tصور واضحة لكل السفن والأحواض والمسيّرة ومنصة النفط في شريط التحكم.\ngroup\tChaos\tالفوضى\nmatch\tEvery round has one tier for all players: silver, gold or diamond. The order is new in every match.\tلكل جولة درجة واحدة لجميع اللاعبين: فضية أو ذهبية أو ماسية. ويتغير الترتيب في كل مباراة.\nmatch\tNo augment is offered to you twice in a match. A card you passed over or rerolled away does not come back.\tلا يُعرض عليك التعزيز نفسه مرتين في المباراة. والبطاقة التي تجاوزتها أو بدّلتها لا تعود.\nmatch\tNew diamond augment for the GLA, Jarmin \"Kill\": Jarmen Kell calls airstrikes, and each shot takes 15% of a vehicle's health, up to 30% with rank.\tتعزيز ماسي جديد لجيش التحرير، جارمن \"القاتل\": جارمن كيل يستدعي غارات جوية، وكل طلقة تنزع 15% من صحة المركبة، حتى 30% مع الرتبة.\ngroup\tMenus\tالقوائم\nitem\tIn an online match, the top line shows your ping beside the frame rate.\tفي المباريات عبر الإنترنت يعرض السطر العلوي زمن الاستجابة (ping) بجانب عدد الإطارات.\nitem\tNew pictures in the menus: a fleet behind the mode cards and network menus, and the three armies on Campaign, Friends, Replays and Options.\tصور جديدة في القوائم: أسطول خلف بطاقات الأنماط وقوائم الشبكة، والجيوش الثلاثة في الحملة والأصدقاء والإعادات والخيارات.\n",
  "files": {
   "mac": {
    "name": "Generals-Next-Mac.zip",
-   "size": 111337685,
-   "sha256": "6689b03b5892bdee06d4bd7d53e9554a1d69a75d0894f630667631b9cdee4be7"
+   "size": 125433358,
+   "sha256": "67dee18e83d4d26985f381f6f1e3687d4066b834ad315e7c9c98e42cf02c8959"
   },
   "windows": {
    "name": "Generals-Next-Windows.zip",
-   "size": 97227838,
-   "sha256": "9657edc899b60266f381175cd2b11e0d4f1ba97a53e69eb69947bfb700fbea41"
+   "size": 111285599,
+   "sha256": "798fc389cfdd1e8500de9bacfdc540780e3f95c2a5ac59b3471ed216ccb9dd22"
   }
  }
 }
