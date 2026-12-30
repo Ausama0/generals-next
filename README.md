@@ -3,15 +3,15 @@
 # Generals Next
 
 A free fan-made mod for **Command & Conquer: Generals – Zero Hour**, with its own build of the game engine for **Windows and Mac**:
-six game modes, ships and sea maps, matches for up to 16 players, new menus and effects, ally pings, smooth 120 fps movement, a harder computer player, and online matches with a ranking.
+seven game modes, zombies, ships and sea maps, matches for up to 16 players, new menus and effects, ally pings, smooth 120 fps movement, a harder computer player, and online matches with a ranking.
 
-> **Test version (0.8).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
-> started 0.8 on a PC yet, and a match between two homes has not been tried either. Please report what goes wrong under **Issues**.
+> **Test version (0.9).** It has mostly been tried on one Mac. The Windows version is made from the same code, but nobody has
+> started 0.9 on a PC yet. Please report what goes wrong under **Issues**.
 
 **[Download the newest version](../../releases)**
 
-**Everybody in a match needs 0.8.** It cannot play together with older versions.
-**You have 0.7 or 0.7.1?** The game offers 0.8 by itself: choose **Update now** in the main menu.
+**Everybody in a match needs 0.9.** It cannot play together with older versions.
+**You have 0.7, 0.7.1 or 0.8?** The game offers 0.9 by itself: choose **Update now** in the main menu.
 From 0.7 on the game finds new versions by itself and gets them when you say so. If you have 0.6 or older, download this version by hand one more time.
 
 ![Main menu](images/main-menu.jpg)
@@ -68,7 +68,7 @@ scroll down and choose **Open Anyway**.
 - This has nothing to do with Generals Online or GenTool. Do not use them together with it.
 
 ## What it adds
-**Six modes**, for skirmish, local network and online rooms:
+**Seven modes**, for skirmish, local network and online rooms:
 
 | Mode | Players | What it is about |
 |---|---|---|
@@ -76,7 +76,8 @@ scroll down and choose **Open Anyway**.
 | **Chaos** | 2 to 10 | No general's powers. Pick one of three augments at the start and with every level, up to seven. There are more than 90. |
 | **Capture the Flag** | 2 to 6 | Two teams, five flags. Hold three of them for three minutes. |
 | **Mid King** | 2 to 5 | Everyone alone. Break the defences of the castle in the middle, take it and hold it for 30 seconds. |
-| **Horde Survival** | 1 to 4 | Together against 20 waves, on three difficulty levels, and on without end if you like. |
+| **Horde Survival** | 1 to 4 | Together against 20 waves, on four difficulty levels, and on without end if you like. Rescue people, take outposts, pick a reward after every wave. |
+| **Horde Zombies** | 1 to 4 | One night of 20 waves behind the wall of a town. Keep the rescue centre alive until dawn. |
 | **NEXT** | 2 to 16 | New units and maps on top of Classic. With **Naval Forces** on: shipyards, 19 ships, sea oil rigs and sea maps. |
 
 ![Mode cards](images/modes.jpg)
@@ -92,7 +93,7 @@ scroll down and choose **Open Anyway**.
 | ![A shipyard](images/sea-shipyard.jpg) | **Shipyards.** Each side has its own. China’s has just finished a corvette. |
 | ![An oil rig](images/sea-oil-rig.jpg) | **Sea oil rigs.** Capture one from a boat and it pays like an oil derrick. |
 
-**Up to 16 players** in one match, and 35 maps of our own.
+**Up to 16 players** in one match, and 46 maps of our own.
 
 ### Everywhere
 These four pictures are from an earlier version; the menus look different now.
@@ -106,6 +107,12 @@ These four pictures are from an earlier version; the menus look different now.
 
 - Units move smoothly in every picture, at up to 120 a second.
 
+**New in 0.9**
+- Horde Zombies, a seventh mode: one night of about an hour behind a wall, 20 waves, four bosses, five night maps.
+- Horde Survival: people to rescue, outposts, enemy camps, rewards to pick, waves with a theme, new bosses, the level Brutal and six new maps.
+- Chaos and the ships are balanced again, and the menus are easier to read.
+- A short silence of the server no longer ends an online match for everyone.
+
 **New in 0.8**
 - Ranked matches, 1 against 1 and 2 against 2, with points, ten tiers and seasons of three months.
 - Damaged ships are repaired at a shipyard, and the prices and strength of all ships were settled.
@@ -114,7 +121,7 @@ These four pictures are from an earlier version; the menus look different now.
 - New pictures in the menus.
 
 **New in 0.7**
-- NEXT, a sixth mode, with ships for all three sides: an aircraft carrier, submarines, hovercraft that land tanks, ships in disguise.
+- NEXT, a new mode, with ships for all three sides: an aircraft carrier, submarines, hovercraft that land tanks, ships in disguise.
 - 23 maps for it, for 2 to 16 players.
 - New water, with foam at the shore and wakes behind the ships. The classic water is still there, in Options.
 - The game updates itself.
@@ -139,6 +146,8 @@ Delete the folder (Windows) or move the app to the Trash (Mac). Settings, saves 
   source code released by Electronic Arts. GPL 3 with EA's additional terms, see [LICENSE.md](LICENSE.md). **This is a changed version, not the original.**
 - [Community Patch 2](https://github.com/TheSuperHackers/GeneralsGamePatch2) by TheSuperHackers, GPL 3. Some of its files are changed here.
 - [Control Bar Pro and Control Bar HD](https://github.com/TheSuperHackers/GeneralsControlBar) by FAS and xezon, MIT licence.
+- Zombie bodies, changed for this mod: "Zombie" by Pixelhouse, "Thin Zombie" by Rosswet Mobile and "Night demon" by nubux, all [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+  Thanks also to Lucian Pavel, EmoPreben, sandsound, tigertowel, HorrorGameMaker.com and NewDLC for theirs, and to AuraVoice, bitetti, Mariel Carmona Varo and Ferk for sounds.
 - The licences of all other parts are in the folder `Licences` of each download.
 - **Source code:** `Generals-Next-engine-source.zip`, beside the downloads of each version, is the engine code both programs were made from.
 
