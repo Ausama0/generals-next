@@ -50,6 +50,19 @@ Needs a Mac with an Apple chip (M1 or newer) and macOS 27.
 The first time, macOS blocks the app, because it is not signed. If you trust it, open **System Settings > Privacy & Security**,
 scroll down and choose **Open Anyway**.
 
+## Install on an Android phone (first test version)
+Needs a phone or tablet with Android 9 or newer and a 64-bit chip, about 4 GB of free space, and a computer with your Zero Hour on it.
+This is the first public test of the phone version: it has only been tried in an emulator, not on a real phone, so speed and heat are unknown.
+
+1. On the phone, download **`Generals-Next-Android.apk`** from the [newest version](../../releases) and open it. Android asks once
+   whether you allow installing from this source, because the app is not from a store.
+2. Start **Generals Next**. It shows an address and a code of six digits.
+3. On the computer, in the same Wi-Fi, open that address in a browser, enter the code and choose your Zero Hour folder.
+   The files go straight from the computer to the phone, not over the internet.
+4. Tap **PLAY** on the phone.
+
+The phone version plays in the same matches as 0.9 on Windows and Mac. It does not update itself yet: for a new version, download the new file and install it over the old one.
+
 ## Play online
 1. Choose **Online** in the main menu, then **Sign in**. Your browser opens to sign in with Discord or Steam. The game never sees your password.
 2. At the end the page shows a short code: type it into the game.
